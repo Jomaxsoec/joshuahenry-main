@@ -10,7 +10,7 @@ const skills = [
 ];
 
 const Cybersecurity = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4">
       <SectionHeading
         title="Cybersecurity Experience"
@@ -18,7 +18,7 @@ const Cybersecurity = () => (
         accent="secondary"
       />
 
-      <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="bg-card border border-border rounded-lg p-8 mb-12">
+      <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="surface p-8 mb-12">
         <h3 className="font-display text-xl font-semibold text-secondary mb-4">Security Background</h3>
         <p className="text-muted-foreground leading-relaxed mb-4">
           My foundation in cybersecurity was built through a B.Tech specialization in Cyber Security
@@ -41,7 +41,7 @@ const Cybersecurity = () => (
       </div>
 
       {/* Work Experience */}
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-8 mb-12">
+      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-8 mb-12">
         <h3 className="font-display text-xl font-semibold text-secondary mb-2">Ethical Hacker Intern</h3>
         <p className="text-muted-foreground text-sm mb-4">Skill Vertex · Oct 2022 – Nov 2022</p>
         <ul className="space-y-2">
@@ -62,14 +62,14 @@ const Cybersecurity = () => (
       <h3 className="font-display text-2xl font-bold text-foreground mb-6">Security Projects</h3>
       <div className="grid md:grid-cols-2 gap-6">
         <ProjectCard
-          title="Digital Forensics Investigation"
+          title="Digital Forensics: Cyber Espionage Investigation"
           description="Simulated cyber espionage investigation with comprehensive evidence collection, network monitoring, and data integrity verification."
           tech={["Airodump", "Snort", "Hashdeep", "Steganography"]}
           features={["Network traffic capture and analysis", "Hash-based data integrity validation", "Steganographic evidence extraction"]}
           accent="secondary"
         />
         <ProjectCard
-          title="WhatsApp Activity Classification"
+          title="WhatsApp Activity Identification"
           description="Deep learning system for identifying in-app activities through wireless network traffic analysis."
           tech={["Airodump-ng", "DNN", "Python"]}
           features={["Wireless packet sniffing and labeling", "DNN-based activity prediction", "Network behavior classification"]}
@@ -80,13 +80,6 @@ const Cybersecurity = () => (
           description="Security assessment of Android 10 using hardware-based attack vectors with Raspberry Pi and Kali Linux."
           tech={["Kali Linux", "Raspberry Pi", "Android"]}
           features={["Remote access exploitation", "Hardware-assisted penetration testing", "Mobile OS vulnerability analysis"]}
-          accent="secondary"
-        />
-        <ProjectCard
-          title="Interactive Amazon Prime Dashboard"
-          description="Data visualization dashboard for analyzing movie release patterns, genre distribution, and rating trends on Amazon Prime."
-          tech={["Data Visualization", "Python", "Analytics"]}
-          features={["Genre and rating trend analysis", "Release date pattern visualization", "Interactive filtering and exploration"]}
           accent="secondary"
         />
       </div>

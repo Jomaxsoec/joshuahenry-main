@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import SectionHeading from "@/components/SectionHeading";
 import TechBadge from "@/components/TechBadge";
+import profilePhoto from "@/assets/profile.jpeg";
 
 const About = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4 max-w-3xl">
       <SectionHeading title="About Me" subtitle="Engineer. Builder. Security-minded." />
 
@@ -12,6 +13,14 @@ const About = () => (
         animate={{ opacity: 1, y: 0 }}
         className="space-y-6 text-muted-foreground leading-relaxed"
       >
+        <div className="relative w-40 h-40 mb-10">
+          <div className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-violet-600/50 to-fuchsia-500/30 blur-2xl" />
+          <img
+            src={profilePhoto}
+            alt="Joshua Marion Henry"
+            className="relative w-40 h-40 rounded-3xl object-cover border border-white/15"
+          />
+        </div>
         <p>
           I hold a B.Tech in Computer Science with a specialization in Cyber Security and IoT from
           Sri Ramachandra Engineering and Technology. My core passion has always been <strong className="text-secondary">Cybersecurity and Ethical Hacking</strong> — 
@@ -57,7 +66,7 @@ const About = () => (
               { lang: "Japanese", level: "Elementary" },
               { lang: "German", level: "Elementary" },
             ].map((l) => (
-              <div key={l.lang} className="bg-card border border-border rounded-lg p-3">
+              <div key={l.lang} className="surface p-3">
                 <div className="text-foreground font-medium text-sm">{l.lang}</div>
                 <div className="text-muted-foreground text-xs">{l.level}</div>
               </div>

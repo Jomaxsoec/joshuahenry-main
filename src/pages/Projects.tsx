@@ -3,6 +3,20 @@ import ProjectCard from "@/components/ProjectCard";
 
 const corporateProjects = [
   {
+    title: "DMP Builder — Clinical Data Management Plan Authoring",
+    description: "Full-stack platform that drafts a clinical study's Data Management Plan from its uploaded source documents, with every statement traceable to a cited passage and a complete review, versioning, and audit workflow.",
+    tech: ["FastAPI", "Claude (AWS Bedrock)", "Milvus", "PostgreSQL", "React", "TypeScript", "PyMuPDF", "Docker"],
+    features: [
+      "YAML source-to-section mapping defining which documents feed each plan field, with guardrails per field",
+      "Hybrid retrieval in Milvus (dense embeddings + BM25) scoped to each study and source document",
+      "Field-by-field LLM drafting with numbered citations — missing sources are flagged as gaps, never guessed",
+      "Readiness matrix showing which sections can be drafted from the documents uploaded so far",
+      "Section-level review and approval, plan versioning, and selective regeneration when a source changes",
+      "Source viewer that highlights the exact cited passage in the PDF, plus a grounded AI assistant for Q&A and rewrites",
+    ],
+    accent: "primary" as const,
+  },
+  {
     title: "Abbott Coaching & Ranking Bot",
     description: "Dual-agent AI system to evaluate coaching quality (CONECTA framework) and rank managerial performance using hybrid retrieval across structured and unstructured enterprise data.",
     tech: ["FastAPI", "Claude (AWS Bedrock)", "PostgreSQL", "Milvus", "LangChain", "LangGraph"],
@@ -136,10 +150,21 @@ const projects = [
     ],
     accent: "primary" as const,
   },
+  {
+    title: "Interactive Amazon Prime Dashboard",
+    description: "Data visualization dashboard for analyzing movie release patterns, genre distribution, and rating trends on Amazon Prime.",
+    tech: ["Data Visualization", "Python", "Analytics"],
+    features: [
+      "Genre and rating trend analysis",
+      "Release date pattern visualization",
+      "Interactive filtering and exploration",
+    ],
+    accent: "primary" as const,
+  },
 ];
 
 const Projects = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4">
       <SectionHeading title="Projects" subtitle="A collection of engineering work across AI, data, and security domains." />
 

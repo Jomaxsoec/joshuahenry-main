@@ -4,7 +4,9 @@ import databricksCert from "@/assets/databricks-cert.png";
 import ciscoBadge from "@/assets/cisco-ethical-hacker.png";
 import claudeCert from "@/assets/claude-cert.jpg";
 
-const certCategories = [
+type Cert = { name: string; issuer: string; featured?: boolean; image?: string; badgeStyle?: boolean };
+
+const certCategories: { title: string; certs: Cert[] }[] = [
   {
     title: "Professional Certifications",
     certs: [
@@ -34,7 +36,7 @@ const certCategories = [
 ];
 
 const Certifications = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4 max-w-3xl">
       <SectionHeading title="Certifications" subtitle="Continuous learning across data engineering, AI, and security." />
 
@@ -43,10 +45,10 @@ const Certifications = () => (
           <motion.div key={cat.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: ci * 0.1 }}>
             <h3 className="font-display text-sm uppercase tracking-wider text-muted-foreground mb-4">{cat.title}</h3>
             <div className="space-y-3">
-              {cat.certs.map((c: any) => (
+              {cat.certs.map((c) => (
                 <div
                   key={c.name}
-                  className={`bg-card border rounded-lg p-5 card-hover ${
+                  className={`surface p-5 card-hover ${
                     c.featured ? "border-primary/50 ring-1 ring-primary/20" : "border-border"
                   }`}
                 >

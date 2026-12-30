@@ -10,7 +10,7 @@ const contacts = [
 ];
 
 const Contact = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4 max-w-2xl">
       <SectionHeading title="Contact" subtitle="Let's connect and build something impactful." />
 
@@ -23,7 +23,7 @@ const Contact = () => (
             transition={{ delay: i * 0.1 }}
           >
             {c.href ? (
-              <a href={c.href} target="_blank" rel="noopener noreferrer" className="block bg-card border border-border rounded-lg p-5 card-hover group">
+              <a href={c.href} target="_blank" rel="noopener noreferrer" className="block surface p-5 card-hover group">
                 <div className="flex items-center gap-4">
                   <c.icon className="text-primary shrink-0" size={20} />
                   <div>
@@ -33,7 +33,7 @@ const Contact = () => (
                 </div>
               </a>
             ) : (
-              <div className="bg-card border border-border rounded-lg p-5">
+              <div className="surface p-5">
                 <div className="flex items-center gap-4">
                   <c.icon className="text-primary shrink-0" size={20} />
                   <div>

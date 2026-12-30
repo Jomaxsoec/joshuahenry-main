@@ -162,7 +162,7 @@ const pipelines = [
 const concepts = ["RAG", "MCP", "Agents", "Tool Calling", "Reliability", "Evals", "Streaming", "Hybrid Search", "Vector DB", "Claude", "FastAPI", "LangGraph"];
 
 const AISystems = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4 max-w-5xl">
       <SectionHeading
         title="AI Systems Engineering"
@@ -175,7 +175,7 @@ const AISystems = () => (
         animate={{ opacity: 1, y: 0 }}
         className="mb-10"
       >
-        <Card className="overflow-hidden border-primary/30 ring-1 ring-primary/20">
+        <Card className="surface border-primary/30 ring-1 ring-primary/20">
           <div className="grid md:grid-cols-[auto_1fr] gap-6 p-6 items-center">
             <img src={claudeCert} alt="Claude Certified Architect" className="w-full md:w-64 rounded-lg border border-border" />
             <div>
@@ -208,7 +208,7 @@ const AISystems = () => (
           { from: "Querying models", to: "Orchestrating workflows" },
           { from: "Generating outputs", to: "Engineering reliability" },
         ].map((s) => (
-          <Card key={s.from} className="p-5 bg-gradient-to-br from-primary/5 to-secondary/5 border-primary/20">
+          <Card key={s.from} className="surface p-5 border-primary/20">
             <div className="flex items-center gap-2 text-sm">
               <span className="text-muted-foreground line-through">{s.from}</span>
               <ArrowRight className="w-4 h-4 text-primary shrink-0" />
@@ -230,7 +230,7 @@ const AISystems = () => (
         </h3>
         <div className="space-y-4">
           {pipelines.map((p) => (
-            <Card key={p.title} className="p-5">
+            <Card key={p.title} className="surface p-5">
               <div className="text-xs uppercase tracking-wider text-muted-foreground mb-3">{p.title}</div>
               <div className="flex flex-wrap items-center gap-2">
                 {p.steps.map((step, i) => (
@@ -258,7 +258,7 @@ const AISystems = () => (
             viewport={{ once: true }}
             transition={{ delay: i * 0.03 }}
           >
-            <AccordionItem value={s.id} className="bg-card border border-border rounded-lg px-5 card-hover">
+            <AccordionItem value={s.id} className="surface px-5 card-hover">
               <AccordionTrigger className="font-display font-semibold text-foreground hover:no-underline">
                 {s.title}
               </AccordionTrigger>
@@ -288,7 +288,7 @@ const AISystems = () => (
         viewport={{ once: true }}
         className="mt-12"
       >
-        <Card className="p-6 bg-gradient-to-br from-primary/10 to-secondary/10 border-primary/30">
+        <Card className="surface p-8 border-primary/30">
           <div className="text-[10px] font-bold uppercase tracking-wider text-primary mb-2">Positioning</div>
           <p className="text-foreground font-display text-lg leading-relaxed">
             Transitioned from an AI user to an AI systems engineer — focused on building scalable, reliable, and production-ready AI solutions.

@@ -23,7 +23,7 @@ const engineeringWork = [
 ];
 
 const Internship = () => (
-  <div className="min-h-screen pt-24 pb-12">
+  <div className="min-h-screen pt-36 pb-16">
     <div className="container mx-auto px-4">
       {/* Header */}
       <SectionHeading
@@ -36,11 +36,11 @@ const Internship = () => (
         <StatCard value="100" label="Days Intensive" />
         <StatCard value="32M+" label="Rows Processed" />
         <StatCard value="50+" label="Engineering Tasks" />
-        <StatCard value="4" label="Production Projects" />
+        <StatCard value="4" label="Bootcamp Projects" />
       </div>
 
       {/* Overview */}
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-8 mb-16">
+      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-8 mb-16">
         <h3 className="font-display text-xl font-semibold text-primary mb-4">Program Overview</h3>
         <p className="text-muted-foreground leading-relaxed mb-4">
           A 100-day intensive bootcamp focused on building real-world data engineering competencies.
@@ -60,7 +60,7 @@ const Internship = () => (
         <h3 className="font-display text-2xl font-bold text-foreground mb-6">Technologies & Tools</h3>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
           {toolCategories.map((cat) => (
-            <motion.div key={cat.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-5">
+            <motion.div key={cat.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-5">
               <h4 className="font-display text-sm uppercase tracking-wider text-muted-foreground mb-3">{cat.title}</h4>
               <div className="flex flex-wrap gap-2">
                 {cat.tools.map((t) => <TechBadge key={t} label={t} variant={cat.accent} />)}
@@ -71,7 +71,7 @@ const Internship = () => (
       </div>
 
       {/* Engineering Work */}
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-8 mb-16">
+      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-8 mb-16">
         <h3 className="font-display text-xl font-semibold text-primary mb-4">Data Engineering Work</h3>
         <ul className="space-y-3">
           {engineeringWork.map((w, i) => (
@@ -84,7 +84,7 @@ const Internship = () => (
       </motion.div>
 
       {/* Big Data */}
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-8 mb-16">
+      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-8 mb-16">
         <h3 className="font-display text-xl font-semibold text-primary mb-4">Big Data Experience</h3>
         <p className="text-muted-foreground leading-relaxed mb-4">
           Gained hands-on experience with distributed computing frameworks for processing data at scale.
@@ -144,7 +144,7 @@ const Internship = () => (
       </div>
 
       {/* Hackathon */}
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-lg p-8 mb-16">
+      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="surface p-8 mb-16">
         <h3 className="font-display text-xl font-semibold text-secondary mb-4">Hackathon Experience</h3>
         <p className="text-muted-foreground leading-relaxed">
           Participated in a <span className="text-secondary font-semibold">34-hour innovation challenge</span> focused on solving
@@ -166,7 +166,7 @@ const Internship = () => (
             "Developed AI-powered automation systems using LLMs and agentic frameworks",
             "Participated in a 34-hour AI innovation hackathon",
           ].map((a, i) => (
-            <div key={i} className="bg-card border border-border rounded-lg p-4 flex items-start gap-3">
+            <div key={i} className="surface p-4 flex items-start gap-3">
               <span className="mt-1 w-2 h-2 rounded-full bg-primary shrink-0" />
               <span className="text-muted-foreground text-sm">{a}</span>
             </div>

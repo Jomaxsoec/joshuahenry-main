@@ -14,7 +14,7 @@ const ProjectCard = ({ title, description, tech, features, accent = "primary" }:
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true }}
-    className="bg-card border border-border rounded-lg p-6 card-hover"
+    className="surface p-6 card-hover"
   >
     <h3 className={`font-display text-xl font-semibold mb-3 ${accent === "primary" ? "text-primary" : "text-secondary"}`}>
       {title}
