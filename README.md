@@ -8,3 +8,10 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Deploying to GitHub Pages
+
+The `main` branch is deployed automatically to GitHub Pages by `.github/workflows/deploy.yml`.
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+After the workflow completes, the portfolio will be available at
+https://jomaxsoec.github.io/joshuahenry-main/.
